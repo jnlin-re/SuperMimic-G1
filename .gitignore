@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.env*
+data/
+checkpoints/
+logs/
+bundle/
+runs/
+*.pt
+*.pth
+*.onnx
+*.npz
+*.tar.gz
+*.mp4
+*.zip
